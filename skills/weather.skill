@@ -1,0 +1,15 @@
+{
+  "skills": [
+    {
+      "name": "get_miaoli_weather",
+      "description": "獲取苗栗公館鄉、頭屋鄉的即時天氣預報，用以觸發特定的化工科普敘事。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "locationName": { "type": "string", "description": "苗栗縣的鄉鎮名稱" }
+        },
+        "required": ["locationName"]
+      }
+    }
+  ]
+}
