@@ -1,0 +1,1 @@
+cat ~/hermes_assignment/.env

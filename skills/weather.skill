@@ -1,15 +1,10 @@
-{
-  "skills": [
-    {
-      "name": "get_miaoli_weather",
-      "description": "獲取苗栗公館鄉、頭屋鄉的即時天氣預報，用以觸發特定的化工科普敘事。",
-      "parameters": {
-        "type": "object",
-        "properties": {
-          "locationName": { "type": "string", "description": "苗栗縣的鄉鎮名稱" }
-        },
-        "required": ["locationName"]
-      }
-    }
-  ]
-}
+[Skill]
+name = cwa_weather_query
+description = 當使用者詢問苗栗、頭份或當地的天氣、下雨狀況、氣溫時，自動觸發此工具呼叫中央氣象署 API。
+
+[Parameters]
+location = string, required, "查詢的縣市或鄉鎮名稱，預設為苗栗縣"
+
+[Handler]
+# 這裡對接底層系統呼叫氣象局的驅動程式路徑
+script_path = ~/hermes_assignment/scripts/weather_handler.py
